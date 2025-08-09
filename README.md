@@ -1,2 +1,2 @@
-# -
-Анхны код
+# Enkhee
+my first ai kod test
